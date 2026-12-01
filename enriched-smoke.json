@@ -1,0 +1,78 @@
+[
+  {
+    "recordId": "alma991000588905906590",
+    "type": "book",
+    "date": "2024",
+    "title": "Artificial intelligence",
+    "creator": "Hurt, Avery Elizabeth, editor",
+    "publisher": "Buffalo, NY : Greenhaven Publishing",
+    "series": "Opposing viewpoints series",
+    "added": {
+      "subjects": [
+        "Artificial intelligence -- Privacy considerations",
+        "Machine consciousness",
+        "ChatGPT"
+      ],
+      "description": "This volume examines the current debate over artificial intelligence from a wide range of perspectives, including existential risk, trust, and consciousness.",
+      "audienceTags": [
+        "general audiences"
+      ]
+    },
+    "dropped": [
+      {
+        "field": "subjects: Computer-assisted instruction",
+        "reason": "not mentioned in record text"
+      },
+      {
+        "field": "audienceTags: students",
+        "reason": "not mentioned in record text"
+      }
+    ]
+  },
+  {
+    "recordId": "alma991000462830606590",
+    "type": "journal",
+    "date": "began 1970",
+    "title": "Artificial intelligence (Online)",
+    "publisher": "Amsterdam : Elsevier Science BV",
+    "added": {
+      "subjects": [
+        "Artificial intelligence"
+      ]
+    },
+    "dropped": [
+      {
+        "field": "description",
+        "reason": "no description or contents provided"
+      },
+      {
+        "field": "audienceTags",
+        "reason": "no description or contents provided"
+      }
+    ]
+  },
+  {
+    "recordId": "alma9913729318406561",
+    "type": "book",
+    "date": "2011",
+    "title": "Artificial intelligence",
+    "creator": "Berlatsky, Noah",
+    "publisher": "Greenhaven Press",
+    "series": "Opposing viewpoints: Artificial intelligence",
+    "added": {},
+    "dropped": [
+      {
+        "field": "subjects",
+        "reason": "no new subjects supported beyond existing"
+      },
+      {
+        "field": "description",
+        "reason": "no description or contents provided"
+      },
+      {
+        "field": "audienceTags",
+        "reason": "no description or contents provided"
+      }
+    ]
+  }
+]
