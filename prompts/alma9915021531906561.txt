@@ -1,0 +1,18 @@
+record_id: alma9915021531906561
+title: Climate Change
+contributor: Henson, Robert
+creationdate: 2008
+type: book
+publisher: Place of publication not identified Rough Guides Limited
+language: eng
+format: 1 online resource
+subject: ["Meteorology & Climatology", "Earth & Environmental Sciences"]
+description: null
+contents: null
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

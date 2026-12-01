@@ -1,0 +1,18 @@
+record_id: alma990001423410106590
+title: Adventurers in Florida history
+contributor: Skinner, Woodward B.
+creationdate: 1974
+type: book
+publisher: Pensacola, Fla. : Town and Country Books
+language: eng
+format: viii, 317 p. : ill. ; 24 cm.
+subject: ["Florida -- History -- Juvenile literature", "Florida -- Biography Juvenile literature", "Florida -- History", "Florida -- Biography"]
+description: Traces the history of Florida through chronologically arranged biographies of the individuals instrumental in shaping it.
+contents: null
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

@@ -1,0 +1,19 @@
+record_id: alma990018073050106590
+title: Personal finance
+contributor: Kapoor, Jack R.
+creationdate: c2009
+type: book
+publisher: Boston : McGraw-Hill Irwin
+language: eng
+format: xxxii, 639 [137] p. ; 29 cm.
+series: The Mcgraw-Hill/Irwin series in finance, insurance and real estate
+subject: ["Finance, Personal"]
+description: null
+contents: null
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

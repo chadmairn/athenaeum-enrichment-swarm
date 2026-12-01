@@ -1,0 +1,18 @@
+record_id: alma991000495360606590
+title: Climate Change
+contributor: Films for the Humanities & Sciences (Firm)
+creationdate: 2014, c2014
+type: video
+publisher: New York, N.Y. : Infobase
+language: eng
+format: 1 streaming video file (37 min.) : sound, color.
+subject: ["Climatic changes"]
+description: Use this resource to encourage students to judge whether or not climate change will impact people differently around the world. The impacts of climate change can be hard to see, but footage from the Arctic, Greenland, Iceland, Africa, the Alps, Bangladesh, India and China shows it's all too much of a reality for the poorest and most vulnerable. The program also provides clear visual explanations of the processes that can cause climate change and gets students engaged in the debate about the extent to which these are caused naturally or as a result of human activity.
+contents: Cyclones (2:00) -- Monitoring Glaciers (3:26) -- Gathering Information (3:59) -- The Causes (3:07) -- Energy Absorption (2:31) -- Greenhouse Gases (2:49) -- Melting Ice (3:25) -- Tajikistan (2:19) -- Rising Seas (2:10) -- Sundarbans (3:15) -- Changing Weather Patterns (2:03) -- Agriculture (2:10) -- Simulations (2:45) -- Credits: Climate Change (0:56)
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

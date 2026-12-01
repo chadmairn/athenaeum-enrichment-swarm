@@ -1,0 +1,18 @@
+record_id: alma990018478930106590
+title: Modernist cuisine : the art and science of cooking
+contributor: Myhrvold, Nathan.
+creationdate: 2011
+type: book
+publisher: Bellevue, Wash. : Cooking Lab
+language: eng
+format: 6 volumes : illustrations ; 28-34 cm
+subject: ["foods", "cooking", "cooking methods", "food composition", "proximate composition", "nutritive value", "nutrients", "quality", "Cooking", "Food", "Gastronomy", "Molecular gastronomy", "Gastronomi", "Matlagning", "Livsmedelskemi"]
+description: An overview of the techniques of modern gastronomy. Nathan Myhrvold, Chris Young, and Maxime Bilet -- scientists, inventors, and accomplished cooks in their own right -- have created a six-volume 2,400 page set that reveals science-inspired techniques for preparing food. The authors and their 20 person team at The Cooking Lab have achieved new flavors and textures by using tools such as water baths, homogenizers, centrifuges, and ingredients such as hydrocolloids, emulsifiers, and enzymes.
+contents: V. 1. History and fundamentals -- v. 2. Techniques and equipment -- v. 3. Animals and plants -- v. 4. Ingredients and preparations -- v. 5. Plated-dish recipes -- v. 6. Kitchen manual -- v. 7. Corrections and clarifications.
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

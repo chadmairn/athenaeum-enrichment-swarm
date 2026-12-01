@@ -1,0 +1,18 @@
+record_id: alma991000493103906590
+title: Personal Finance
+contributor: B.E. Publishing, Inc.
+creationdate: 2016
+type: video
+publisher: Place of publication not identified : B.E. Publishing, Inc.
+language: eng
+format: 1 online resource (1 video file (25 min., 20 sec.)) : sound, color.
+series: When Am I Ever Going to Use This?
+description: The skills and examples in this video help students realize that using personal finance skills will impact their lives today and in the future. Real professionals explain how and why learning personal finance was a key to their current and future success. Topics Included: spending & budgeting, saving & investing, managing debt, financial planning and more.
+contents: Introduction: Personal Finance: When am I Ever Going to Use This? (2:31) -- Personal Finance (4:56) -- Creating a Budget (2:47) -- Banking (2:11) -- Investing (2:25) -- Understanding your Paycheck (2:07) -- Managing your Debt (2:31) -- Credit Scores (3:26) -- Recap (1:25) -- Credits: Personal Finance: When am I Ever Going to Use This? (0:11)
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

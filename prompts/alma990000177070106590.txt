@@ -1,0 +1,18 @@
+record_id: alma990000177070106590
+title: The Encyclopedia of organic gardening
+contributor: Rodale, J. I.
+creationdate: 1959
+type: book
+publisher: Emmaus, Pa., Rodale Books
+language: eng
+format: vi, 1145 p. illus., map, tables. 23 cm.
+subject: ["Organic gardening -- Dictionaries"]
+description: null
+contents: null
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

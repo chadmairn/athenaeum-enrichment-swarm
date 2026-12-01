@@ -1,0 +1,19 @@
+record_id: alma991000474242106590
+title: Urban gardening for dummies
+contributor: National Gardening Association
+creationdate: 2013
+type: book
+publisher: Wiley
+language: eng
+format: 1 online resource (363 p.)
+series: For dummies
+subject: ["Urban gardening"]
+description: The easy way to succeed at urban gardening A townhouse yard, a balcony, a fire escape, a south-facing window-even a basement apartment can all be suitable locations to grow enough food to save a considerable amount of money and enjoy the freshest, healthiest produce possible. Urban Gardening For Dummies helps you make the most of limited space through the use of proven small-space gardening techniques that allow gardeners to maximize yield while minimizing space. Covers square-foot gardening and vertical and layered gardeningIncludes guidance on workin
+contents: pt. I. Urban gardening 101 -- pt. II. Gardening basics -- pt. III. Places and ways to garden -- pt. IV. Growing plants in the city -- pt. V. Growing to perfection -- pt. VI. The part of tens.
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

@@ -1,0 +1,18 @@
+record_id: alma990001661590106590
+title: Florida history
+contributor: Bamford, Hal.
+creationdate: between 1982 and 1985, c1976
+type: book
+publisher: St. Petersburg, Fla. : Great Outdoors Pub. Co.
+language: eng
+format: 77 p. : ill. ; 28 cm.
+subject: ["Florida -- History"]
+description: null
+contents: null
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

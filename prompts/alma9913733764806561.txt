@@ -1,0 +1,19 @@
+record_id: alma9913733764806561
+title: Jazz
+contributor: Holmes, Thom.
+creationdate: c2006
+type: book
+publisher: New York, NY : Facts On File
+language: eng
+format: 1 online resource (354 p.)
+series: American popular music
+subject: ["Jazz -- Dictionaries", "Jazz musicians -- Biography Dictionaries"]
+description: American history. Born of oppression and built upon improvisation, it transcends racial divisions and continuously evolves with the times. Originating in New Orleans, jazz migrated north during the Roaring Twenties, ignited by the Hot Jazz of Louis Armstrong. During the Great Depression, Duke Ellington and Fletcher Henderson brought the captivating sounds of Harlem nightclubs to dance halls across the country and helped usher in the Swing Era. As music tastes changed and rock and roll emerged during the 1950s, Miles Davis initiated a new era in jazz, and a legacy that lives on today. American
+contents: Cover; Front Matter; Contents; Foreword: The Legacy of Jazz; Preface; Acknowledgments; About This Book; Introducing Jazz; A; B; C; D; E; F; G; H; I; J; K; L; M; N; O; P; Q; R; S; T; U; V; W; Y; Z; Appendix I: A Century of Jazz Recordings; Appendix II: Geographical HIstory of Early Jazz (1900-1950); Appendix III: Evolution of Jazz Styles; Appendix IV: Jazz in the Movies; Appendix V: Grammy Awards for Jazz; Appendix VI: Jazz at Lincoln Center Inaugual Hall of Fame Inductees; Glossary of Music Terms; End Notes and Further Reading; Editorial Board of Advisers; Index
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.

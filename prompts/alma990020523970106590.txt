@@ -1,0 +1,18 @@
+record_id: alma990020523970106590
+title: Jazz : a film by Ken Burns
+contributor: Burns, Ken
+creationdate: ©2004
+type: video
+publisher: Alexandria, Va. : PBS Home Video ; Hollywood, Calif. : Distributed by Paramount Home Entertainment
+language: eng
+format: 10 videodiscs (approximately 19 hr.) : sound, color, black and white ; 4 3/4 in.
+subject: ["Jazz -- History and criticism", "Documentary films", "Films for hard of hearing people", "Jazz", "Jazz musicians"]
+description: Episode 1. Jazz is born in New Orleans at the turn of the century emerging from several forms of music including ragtime, marching bands, work songs, spirituals, creole music, funeral parade music and above all, the blues. Musicians profiled here who advanced early jazz are Buddy Bolden, Jelly Roll Morton, Sidney Bechet, Freddie Keppard, and musicians of the Original Dixieland Jazz Band.
+contents: Episode One. Gumbo (90 min.) -- Episode Two. The gift (120 min.) -- Episode Three. Our language (120 min.) -- Episode Four. The true welcome (120 min.) -- Episode Five. Swing: pure pleasure (90 min.) -- Episode Six. Swing: the velocity of celebration (105 min.) -- Episode Seven. Dedicated to chaos (120 min.) -- Episode Eight. Risk (120 min.) -- Episode Nine. The adventure (120 min.) -- Episode Ten. A masterpiece by midnight (120 min.).
+
+Enrichment instructions:
+- Add subjects, a one-sentence description, and audience tags.
+- Verify every added field against the record text.
+- If the record text does not support a field, drop it and say why.
+- Never use a subject that appears only in a different record.
+- Keep the original title, creator, date, type, and record ID exactly as given, character for character.
