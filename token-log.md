@@ -21,3 +21,9 @@ Muse Code session usage at Round B: Input 814240 (Cached 714864), Output 29393, 
 Model: muse-ember-1.0
 Date/time: 2026-12-01 21:47:18 UTC
 Muse Code session usage at Round C: Input 944323 (Cached 855500), Output 15837, Total 960160, Turns 16.
+
+## Round D: README
+
+Model: muse-ember-1.0
+Date/time: 2026-12-02 20:06:05 UTC
+Muse Code session usage at Round D: Input 263619 (Cached 206404), Output 8947, Total 272566, Turns 6.
